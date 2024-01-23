@@ -1,4 +1,4 @@
-
+Welcome to Wiki for our final Project "CloudZ"
 
 The project is a messageboard with diffrent feutures made by our team. And contributers from other class members project!
 "We wanted to try someting new design and come up with the idea for a splitted screen pleas enjoy"
